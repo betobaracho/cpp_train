@@ -1,0 +1,6 @@
+leopardo;Felino da áfrica
+barbeiro;Profissão que cuida da beleza masculina
+esmeralda;Pedra preciosa
+cachorro;animal doméstico
+sapiens;livro de Yoval Harari
+egito;país africano
